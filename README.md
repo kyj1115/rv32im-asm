@@ -102,7 +102,7 @@ CPUlator 내장 어셈블러로 컴파일한 결과가 아니라 본 프로젝�
 
 ## 9. 실행 영상
 
-- 시연 영상 URL: **https://docs.google.com/forms/d/e/1FAIpQLSdpmMGfqePx17QgD_YWQTy3fGHJSn9rlkudGHEIrYfGRJAhhw/viewform**
+- 시연 영상 URL: **https://youtu.be/5gg2gw5I-es**
 
 example1 및 example2 실행
 
